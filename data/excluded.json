@@ -1,0 +1,24 @@
+[
+  {
+    "id": "asan-dunpo",
+    "name": "둔포양조장",
+    "regionId": "chungnam-asan",
+    "product": "해쌀이",
+    "reason": "2017년 폐업. 2022-09-30부로 양조 업무 종료 보도(단비뉴스 2022-12-30, 2023-01-06). 블로그·지도에 여전히 남아 있어 가장 위험한 항목.",
+    "sourceGrades": [
+      "B"
+    ],
+    "action": "어떤 화면에도 노출 금지"
+  },
+  {
+    "id": "boryeong-misan",
+    "name": "미산주조장",
+    "regionId": "chungnam-boryeong",
+    "product": null,
+    "reason": "2022년 6차산업 목록에는 있으나 2025년 공장등록현황에는 없음. 확인 전까지 제외.",
+    "sourceGrades": [
+      "C"
+    ],
+    "action": "확인 전까지 노출 금지"
+  }
+]

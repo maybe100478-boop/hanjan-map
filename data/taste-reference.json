@@ -1,0 +1,72 @@
+[
+  {
+    "id": "seoul-jangsu",
+    "name": "서울장수막걸리",
+    "styleNote": "청량하고 드라이한 대중적 스타일",
+    "taste": {
+      "sweet": null,
+      "carbonation": null,
+      "acidity": null,
+      "body": null,
+      "aroma": null,
+      "finish": null
+    },
+    "tasteStatus": "not_measured"
+  },
+  {
+    "id": "jipyeong",
+    "name": "지평생막걸리",
+    "styleNote": "부드러운 단맛, 낮은 산미",
+    "taste": {
+      "sweet": null,
+      "carbonation": null,
+      "acidity": null,
+      "body": null,
+      "aroma": null,
+      "finish": null
+    },
+    "tasteStatus": "not_measured"
+  },
+  {
+    "id": "guksundang",
+    "name": "국순당 생막걸리",
+    "styleNote": "담백하고 균형 잡힌",
+    "taste": {
+      "sweet": null,
+      "carbonation": null,
+      "acidity": null,
+      "body": null,
+      "aroma": null,
+      "finish": null
+    },
+    "tasteStatus": "not_measured"
+  },
+  {
+    "id": "nurin-maeul",
+    "name": "느린마을막걸리",
+    "styleNote": "산뜻하고 탄산이 살아 있는",
+    "taste": {
+      "sweet": null,
+      "carbonation": null,
+      "acidity": null,
+      "body": null,
+      "aroma": null,
+      "finish": null
+    },
+    "tasteStatus": "not_measured"
+  },
+  {
+    "id": "sunsu",
+    "name": "순수 생막걸리",
+    "styleNote": "가볍고 깔끔한",
+    "taste": {
+      "sweet": null,
+      "carbonation": null,
+      "acidity": null,
+      "body": null,
+      "aroma": null,
+      "finish": null
+    },
+    "tasteStatus": "not_measured"
+  }
+]

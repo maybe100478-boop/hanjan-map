@@ -1,0 +1,125 @@
+{
+  "slug": "chungnam-2026",
+  "title": "2026 충남술 TOP10",
+  "updated": "2026-12-17",
+  "years": [
+    {
+      "year": 2026,
+      "note": "32개 양조장·42개 제품 출품, 2026-04-30 발표",
+      "items": [
+        {
+          "category": "탁주",
+          "product": "쌀쌀이랑 생막걸리",
+          "maker": "주로(골목양조장)",
+          "region": "예산",
+          "breweryId": "yesan-juro"
+        },
+        {
+          "category": "탁주",
+          "product": "색조작주 흰 01",
+          "maker": "우쥬라익썸",
+          "region": "천안",
+          "breweryId": "cheonan-saekjo"
+        },
+        {
+          "category": "약·청주",
+          "product": "한산소곡주 3종",
+          "maker": "한산모시양조장·자향소곡주·토박이소곡주",
+          "region": "서천",
+          "breweryId": null
+        },
+        {
+          "category": "과실주",
+          "product": "두레앙 샤인머스캇 와인",
+          "maker": "두레양조",
+          "region": "천안",
+          "breweryId": null
+        },
+        {
+          "category": "과실주",
+          "product": "추사 50",
+          "maker": "예산사과와인",
+          "region": "예산",
+          "breweryId": "yesan-sagwawine"
+        },
+        {
+          "category": "증류주",
+          "product": "배로피어펙트 르네상스",
+          "maker": "랩투보틀",
+          "region": "천안",
+          "breweryId": null
+        },
+        {
+          "category": "증류주",
+          "product": "파동",
+          "maker": "목천도가",
+          "region": "천안",
+          "breweryId": null
+        },
+        {
+          "category": "증류주",
+          "product": "고마소주 40",
+          "maker": "신평양조장",
+          "region": "당진",
+          "breweryId": "dangjin-sinpyeong"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "note": "36개 양조장·52개 제품, 2025-04-20 발표",
+      "items": [
+        {
+          "category": "탁주",
+          "product": "간월도 달빛따라",
+          "maker": "큰마을",
+          "region": "서산",
+          "breweryId": "seosan-keunmaeul"
+        },
+        {
+          "category": "약·청주",
+          "product": "한산소곡주 / 녹천한산소곡주 / 한산명품소곡주",
+          "maker": "순자할머니소곡주·녹천주조장·명품소곡주",
+          "region": "서천",
+          "breweryId": null
+        },
+        {
+          "category": "약·청주",
+          "product": "대천바다 금빛",
+          "maker": "명주도가",
+          "region": "보령",
+          "breweryId": null
+        },
+        {
+          "category": "과실주",
+          "product": "추사애플와인",
+          "maker": "예산사과와인",
+          "region": "예산",
+          "breweryId": "yesan-sagwawine"
+        },
+        {
+          "category": "증류주",
+          "product": "두레앙 목통숙성주 / 천년지기 한산소곡화주 / 태안별주 40",
+          "maker": "두레양조·자향소곡주·태안발효",
+          "region": "천안·서천·태안",
+          "breweryId": "taean-taeanbalhyo"
+        },
+        {
+          "category": "기타",
+          "product": "감탄주",
+          "maker": "객제",
+          "region": "부여",
+          "breweryId": "buyeo-gaekje"
+        },
+        {
+          "category": "디자인상",
+          "product": "여유 25",
+          "maker": "양촌양조",
+          "region": "논산",
+          "breweryId": "nonsan-yangchon"
+        }
+      ]
+    }
+  ],
+  "caution": "표기 혼선: 태안별주(○)/태안벌주(×), 쌀쌀이랑(○)/쌀쌀쌀랑(×). 두레앙/두레양은 공식 표기 확인 중."
+}

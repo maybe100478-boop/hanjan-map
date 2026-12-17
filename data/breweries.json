@@ -1,0 +1,1739 @@
+[
+  {
+    "id": "cheonan-jipyeong",
+    "name": "지평주조 천안공장",
+    "regionId": "chungnam-cheonan",
+    "eupmyeon": "성남면",
+    "address": "충남 천안시 동남구 성남면 5산단1로 81",
+    "addressNote": null,
+    "lat": 36.7396797,
+    "lng": 127.2598365,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "지평생막걸리(전국 공급), 수출용 지평프레시·달밤·말차·리치",
+    "products": [
+      "cheonan-jipyeong-main"
+    ],
+    "phone": null,
+    "channels": [
+      "전국 유통"
+    ],
+    "tags": [],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [
+      "‘천안 막걸리’로 소개하지 않습니다. 브랜드의 뿌리는 경기 양평이고, 천안은 2023년 5월 준공한 대량생산 공장입니다."
+    ],
+    "note": null,
+    "sourceGrades": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "cheonan-ipjang",
+    "name": "입장주조",
+    "regionId": "chungnam-cheonan",
+    "eupmyeon": "입장면",
+    "address": "충남 천안시 서북구 입장면 성진로 808",
+    "addressNote": null,
+    "lat": 36.9145693,
+    "lng": 127.2202816,
+    "geoPrecision": "road",
+    "foundedYear": 1966,
+    "productSummary": "입장탁주 7%(750ml), 천안연미주 13%(약주)",
+    "products": [
+      "cheonan-ipjang-main"
+    ],
+    "phone": "041-585-5005",
+    "channels": [],
+    "tags": [],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [],
+    "note": "생쌀발효법",
+    "sourceGrades": [
+      "B",
+      "C"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "cheonan-saekjo",
+    "name": "색조작주(우쥬라익썸)",
+    "regionId": "chungnam-cheonan",
+    "eupmyeon": null,
+    "address": "충남 천안시 서북구 쌍용대로 43-16 1층",
+    "addressNote": null,
+    "lat": 36.8003341,
+    "lng": 127.1310371,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "색조작주 흰 01(탁주 750ml)·흰 02",
+    "products": [
+      "cheonan-saekjo-main"
+    ],
+    "phone": null,
+    "channels": [
+      "공식몰",
+      "충남 농사랑"
+    ],
+    "tags": [
+      "TOP10-2026"
+    ],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [],
+    "note": null,
+    "sourceGrades": [
+      "A"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "cheonan-cheona",
+    "name": "천아양조장",
+    "regionId": "chungnam-cheonan",
+    "eupmyeon": "구성동",
+    "address": "충남 천안시 동남구 고래울길 8(구성동)",
+    "addressNote": null,
+    "lat": 36.7972993,
+    "lng": 127.1655612,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "탁주·약주(제품명 미확인)",
+    "products": [],
+    "phone": "041-565-0620",
+    "channels": [],
+    "tags": [],
+    "status": "phone_check",
+    "needsCall": true,
+    "caveats": [
+      "탁주 제품명을 확인하고 있습니다."
+    ],
+    "note": null,
+    "sourceGrades": [
+      "A",
+      "C"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "cheonan-seongsa",
+    "name": "성사학주",
+    "regionId": "chungnam-cheonan",
+    "eupmyeon": "직산읍",
+    "address": "충남 천안시 서북구 직산읍 군서1길 59-14",
+    "addressNote": null,
+    "lat": 36.9033307,
+    "lng": 127.1608454,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "막걸리(제품명 미확인)",
+    "products": [],
+    "phone": null,
+    "channels": [],
+    "tags": [],
+    "status": "phone_check",
+    "needsCall": true,
+    "caveats": [
+      "실제로 빚고 있는지 확인하고 있습니다."
+    ],
+    "note": null,
+    "sourceGrades": [
+      "A"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "cheonan-heungjin",
+    "name": "흥진담은",
+    "regionId": "chungnam-cheonan",
+    "eupmyeon": "수신면",
+    "address": "충남 천안시 동남구 수신면 신풍2길 16-18",
+    "addressNote": null,
+    "lat": 36.7394205,
+    "lng": 127.2753787,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "담은쌀막걸리 6%(375ml)",
+    "products": [],
+    "phone": null,
+    "channels": [],
+    "tags": [],
+    "status": "phone_check",
+    "needsCall": true,
+    "caveats": [
+      "홈페이지상 본사·공장은 청주 옥산입니다. 천안에서 빚는지 확인하고 있습니다."
+    ],
+    "note": null,
+    "sourceGrades": [
+      "B"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "cheonan-sinbang",
+    "name": "신방주",
+    "regionId": "chungnam-cheonan",
+    "eupmyeon": null,
+    "address": "충남 천안시 동남구 통정2길 6-2 1층",
+    "addressNote": null,
+    "lat": 36.7781275,
+    "lng": 127.1330647,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "탁주 면허(제품명 미확인)",
+    "products": [],
+    "phone": null,
+    "channels": [],
+    "tags": [],
+    "status": "phone_check",
+    "needsCall": true,
+    "caveats": [
+      "2023년 면허 목록에 탁주가 있습니다. 제품명은 확인 중입니다."
+    ],
+    "note": null,
+    "sourceGrades": [
+      "C"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "gongju-sagok",
+    "name": "사곡양조원",
+    "regionId": "chungnam-gongju",
+    "eupmyeon": "사곡면",
+    "address": "충남 공주시 사곡면 마곡사로 49",
+    "addressNote": null,
+    "lat": 36.4981626,
+    "lng": 127.0287323,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "알밤막걸리, 왕밤주 6%, 참새와허수아비 생막걸리",
+    "products": [
+      "gongju-sagok-main"
+    ],
+    "phone": null,
+    "channels": [
+      "직판장 08~18시(무료 시음)",
+      "bamsul.com"
+    ],
+    "tags": [],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [
+      "2025년 10월 공장 이전 이야기가 있어 주소를 확인하고 있습니다."
+    ],
+    "note": null,
+    "sourceGrades": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "gongju-banpo",
+    "name": "공주반포주조",
+    "regionId": "chungnam-gongju",
+    "eupmyeon": "반포면",
+    "address": "충남 공주시 반포면 공암제방길 2-9",
+    "addressNote": null,
+    "lat": 36.3965522,
+    "lng": 127.2531942,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "계룡산 쌀막걸리, 계룡산 동동주, 더덕술",
+    "products": [
+      "gongju-banpo-main"
+    ],
+    "phone": "041-857-7022",
+    "channels": [],
+    "tags": [],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [],
+    "note": "2대째, 지하암반수",
+    "sourceGrades": [
+      "C"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "gongju-sinpung",
+    "name": "신풍양조장",
+    "regionId": "chungnam-gongju",
+    "eupmyeon": "신풍면",
+    "address": "충남 공주시 신풍면 산성길 5-14",
+    "addressNote": null,
+    "lat": 36.5144924,
+    "lng": 126.957062,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "막걸리(제품명 미확인)",
+    "products": [],
+    "phone": null,
+    "channels": [],
+    "tags": [],
+    "status": "phone_check",
+    "needsCall": true,
+    "caveats": [
+      "제품 정보가 없습니다."
+    ],
+    "note": null,
+    "sourceGrades": [
+      "C"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "boryeong-daecheon",
+    "name": "대천합동주조장",
+    "regionId": "chungnam-boryeong",
+    "eupmyeon": "대천동",
+    "address": "충남 보령시 중앙로 70-1(대천동)",
+    "addressNote": null,
+    "lat": 36.3505269,
+    "lng": 126.5965424,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "탁주",
+    "products": [],
+    "phone": "041-933-7721",
+    "channels": [],
+    "tags": [],
+    "status": "phone_check",
+    "needsCall": true,
+    "caveats": [
+      "제품 브랜드와 판매처를 확인하고 있습니다."
+    ],
+    "note": null,
+    "sourceGrades": [
+      "A"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "boryeong-mud",
+    "name": "보령머드주조",
+    "regionId": "chungnam-boryeong",
+    "eupmyeon": "웅천읍",
+    "address": "충남 보령시 웅천읍 장터중앙길 63",
+    "addressNote": null,
+    "lat": 36.2303519,
+    "lng": 126.6014672,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "동동주",
+    "products": [],
+    "phone": "041-934-0877",
+    "channels": [],
+    "tags": [],
+    "status": "phone_check",
+    "needsCall": true,
+    "caveats": [
+      "제품 브랜드와 판매처를 확인하고 있습니다."
+    ],
+    "note": null,
+    "sourceGrades": [
+      "A"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "boryeong-ungcheon",
+    "name": "웅천합동주조장",
+    "regionId": "chungnam-boryeong",
+    "eupmyeon": "웅천읍",
+    "address": "충남 보령시 웅천읍 외성1길 19",
+    "addressNote": null,
+    "lat": 36.2503186,
+    "lng": 126.6134265,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "탁주",
+    "products": [],
+    "phone": "041-933-2016",
+    "channels": [],
+    "tags": [],
+    "status": "phone_check",
+    "needsCall": true,
+    "caveats": [
+      "제품 브랜드와 판매처를 확인하고 있습니다."
+    ],
+    "note": "소맥분 사용",
+    "sourceGrades": [
+      "A"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "asan-eumbong",
+    "name": "음봉양조장",
+    "regionId": "chungnam-asan",
+    "eupmyeon": "음봉면",
+    "address": "충남 아산시 음봉면 음봉면로 28",
+    "addressNote": null,
+    "lat": 36.8495708,
+    "lng": 127.013394,
+    "geoPrecision": "road",
+    "foundedYear": 1949,
+    "productSummary": "음봉생막걸리 6%(750ml·1.7L)",
+    "products": [
+      "asan-eumbong-main"
+    ],
+    "phone": "041-543-2820",
+    "channels": [
+      "직판 07~18시",
+      "박스 택배"
+    ],
+    "tags": [],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [],
+    "note": "안씨 삼형제",
+    "sourceGrades": [
+      "B",
+      "C"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "asan-sinchang",
+    "name": "신창양조장",
+    "regionId": "chungnam-asan",
+    "eupmyeon": "신창면",
+    "address": "충남 아산시 신창면 서부북로 630",
+    "addressNote": null,
+    "lat": 36.80336,
+    "lng": 126.9353322,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "신창막걸리(생쌀막걸리)",
+    "products": [
+      "asan-sinchang-main"
+    ],
+    "phone": "041-547-4111",
+    "channels": [],
+    "tags": [],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [
+      "2019년 기준 택배·배달을 하지 않았습니다. 판매 방식은 전화로 확인하세요."
+    ],
+    "note": "지하 100m 암반수",
+    "sourceGrades": [
+      "C"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "asan-songak",
+    "name": "송악양조장",
+    "regionId": "chungnam-asan",
+    "eupmyeon": "송악면",
+    "address": "충남 아산시 송악면 송악로 795",
+    "addressNote": null,
+    "lat": 36.7323517,
+    "lng": 127.0088105,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "외암막걸리(쌀 100%)",
+    "products": [
+      "asan-songak-main"
+    ],
+    "phone": "041-541-4758",
+    "channels": [
+      "아산시내 한정"
+    ],
+    "tags": [],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [
+      "마지막 자료가 2022년 인터뷰라 지금 영업하는지 확인하고 있습니다."
+    ],
+    "note": "외암민속마을의 술",
+    "sourceGrades": [
+      "B",
+      "C"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "asan-igasubul",
+    "name": "이가수불",
+    "regionId": "chungnam-asan",
+    "eupmyeon": "도고면",
+    "address": "충남 아산시 도고면 기곡로77번길 30-7",
+    "addressNote": null,
+    "lat": 36.7600316,
+    "lng": 126.8836335,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "이상헌 탁주 14%·19%(500ml)",
+    "products": [
+      "asan-igasubul-main"
+    ],
+    "phone": "041-543-2348",
+    "channels": [
+      "온라인(다팜)"
+    ],
+    "tags": [],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [],
+    "note": "진한 탁주",
+    "sourceGrades": [
+      "C"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "asan-mosan",
+    "name": "모산양조장",
+    "regionId": "chungnam-asan",
+    "eupmyeon": "배방읍",
+    "address": "충남 아산시 배방읍 모산로161번길 6",
+    "addressNote": null,
+    "lat": 36.7754938,
+    "lng": 127.0606241,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "탁주(제품명 미확인)",
+    "products": [],
+    "phone": null,
+    "channels": [],
+    "tags": [],
+    "status": "phone_check",
+    "needsCall": true,
+    "caveats": [
+      "소규모. 제품명은 확인 중입니다."
+    ],
+    "note": null,
+    "sourceGrades": [
+      "C"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "asan-asanmyeongju",
+    "name": "아산명주",
+    "regionId": "chungnam-asan",
+    "eupmyeon": "배방읍",
+    "address": "충남 아산시 배방읍 고불로 21-16",
+    "addressNote": null,
+    "lat": 36.709802,
+    "lng": 127.0693971,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "탁주·약주·증류 면허",
+    "products": [],
+    "phone": null,
+    "channels": [],
+    "tags": [],
+    "status": "phone_check",
+    "needsCall": true,
+    "caveats": [
+      "제품을 확인하고 있습니다."
+    ],
+    "note": null,
+    "sourceGrades": [
+      "C"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "asan-jiksul",
+    "name": "직술연구소",
+    "regionId": "chungnam-asan",
+    "eupmyeon": "송악면",
+    "address": "충남 아산시 송악면 외암로 671",
+    "addressNote": null,
+    "lat": 36.7051052,
+    "lng": 126.9968151,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "탁주·소주 면허",
+    "products": [],
+    "phone": null,
+    "channels": [],
+    "tags": [],
+    "status": "phone_check",
+    "needsCall": true,
+    "caveats": [
+      "제품을 확인하고 있습니다."
+    ],
+    "note": null,
+    "sourceGrades": [
+      "C"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "seosan-keunmaeul",
+    "name": "큰마을",
+    "regionId": "chungnam-seosan",
+    "eupmyeon": "부석면",
+    "address": "충남 서산시 부석면 간월도1길 73",
+    "addressNote": null,
+    "lat": 36.6088077,
+    "lng": 126.416456,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "간월도 달빛따라 10.5%(375ml)",
+    "products": [
+      "seosan-keunmaeul-main"
+    ],
+    "phone": null,
+    "channels": [],
+    "tags": [
+      "TOP10-2025"
+    ],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [
+      "판매처가 사실상 ‘큰마을영양굴밥’ 식당 한 곳입니다. 방문 판매 여부는 확인 중입니다."
+    ],
+    "note": null,
+    "sourceGrades": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "seosan-myeongga",
+    "name": "서산명가지앤지주조",
+    "regionId": "chungnam-seosan",
+    "eupmyeon": "수석동",
+    "address": "충남 서산시 수석동 수석순환로 185-20",
+    "addressNote": null,
+    "lat": 36.7660766,
+    "lng": 126.4948435,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "생강막걸리, 생강주(약주)",
+    "products": [],
+    "phone": null,
+    "channels": [],
+    "tags": [],
+    "status": "phone_check",
+    "needsCall": true,
+    "caveats": [
+      "제품 정보가 거의 없습니다."
+    ],
+    "note": null,
+    "sourceGrades": [
+      "A"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "nonsan-yangchon",
+    "name": "양촌양조",
+    "regionId": "chungnam-nonsan",
+    "eupmyeon": "양촌면",
+    "address": "충남 논산시 양촌면 매죽헌로1665번길 14-7",
+    "addressNote": null,
+    "lat": 36.1380648,
+    "lng": 127.2343265,
+    "geoPrecision": "road",
+    "foundedYear": 1923,
+    "productSummary": "양촌생막걸리 6%, 우렁이쌀 손막걸리 7.5%, 드라이",
+    "products": [
+      "nonsan-yangchon-main"
+    ],
+    "phone": "041-741-2011",
+    "channels": [
+      "한옥 양조장",
+      "체험",
+      "막걸리 박물관(2026-10 리뉴얼)"
+    ],
+    "tags": [
+      "찾아가는양조장-2016"
+    ],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [],
+    "note": "3대째",
+    "sourceGrades": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "nonsan-jangin",
+    "name": "장인정신",
+    "regionId": "chungnam-nonsan",
+    "eupmyeon": "연산면",
+    "address": "충남 논산시 연산면 선비로623번길 5",
+    "addressNote": null,
+    "lat": 36.238603,
+    "lng": 127.178362,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "찹쌀막걸리 8%(750ml), 땅콩막걸리 6%, 맛술 미온 20%",
+    "products": [
+      "nonsan-jangin-main"
+    ],
+    "phone": null,
+    "channels": [
+      "한살림 공급"
+    ],
+    "tags": [],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [],
+    "note": "유기농 찹쌀 + 우리밀 누룩, 감미료 무첨가",
+    "sourceGrades": [
+      "A"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "dangjin-sinpyeong",
+    "name": "신평양조장",
+    "regionId": "chungnam-dangjin",
+    "eupmyeon": "신평면",
+    "address": "충남 당진시 신평면 신평로 813",
+    "addressNote": null,
+    "lat": 36.8835951,
+    "lng": 126.774785,
+    "geoPrecision": "road",
+    "foundedYear": 1933,
+    "productSummary": "백련 생막걸리 스노우 6%, 미스티 7%, 콩당콩당 7%, 고마소주 40",
+    "products": [
+      "dangjin-sinpyeong-main"
+    ],
+    "phone": "041-362-6080",
+    "channels": [
+      "직판",
+      "양조 갤러리·체험",
+      "당진팜 온라인"
+    ],
+    "tags": [
+      "TOP10-2026",
+      "찾아가는양조장-2013",
+      "식품명인"
+    ],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [
+      "공장등록 주소는 신평로 809, 홍보 주소는 813입니다. 방문은 813 기준."
+    ],
+    "note": "3대째",
+    "sourceGrades": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "dangjin-myeoncheon",
+    "name": "당진면천주조",
+    "regionId": "chungnam-dangjin",
+    "eupmyeon": "면천면",
+    "address": "충남 당진시 면천면 동문1길 11-23",
+    "addressNote": null,
+    "lat": 36.8194847,
+    "lng": 126.6677817,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "면천 샘물 막걸리",
+    "products": [
+      "dangjin-myeoncheon-main"
+    ],
+    "phone": "041-356-0377",
+    "channels": [],
+    "tags": [],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [],
+    "note": "저온 장기발효",
+    "sourceGrades": [
+      "C"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "dangjin-seonggwang",
+    "name": "성광주조",
+    "regionId": "chungnam-dangjin",
+    "eupmyeon": "순성면",
+    "address": "충남 당진시 순성면 봉소길 41",
+    "addressNote": null,
+    "lat": 36.8425372,
+    "lng": 126.6929555,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "미담 막걸리",
+    "products": [
+      "dangjin-seonggwang-main"
+    ],
+    "phone": null,
+    "channels": [
+      "충청권 홈플러스",
+      "당진·서산·평택·아산"
+    ],
+    "tags": [],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [],
+    "note": "2010 우리술 품평회 생막걸리 대상",
+    "sourceGrades": [
+      "B",
+      "C"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "dangjin-wangmaesil",
+    "name": "순성왕매실영농조합",
+    "regionId": "chungnam-dangjin",
+    "eupmyeon": "순성면",
+    "address": "충남 당진시 순성면 매실로 398",
+    "addressNote": null,
+    "lat": 36.8312818,
+    "lng": 126.7074536,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "왕매실 막걸리, 매화꽃비 6.5%, 아미주 25·40",
+    "products": [
+      "dangjin-wangmaesil-main"
+    ],
+    "phone": null,
+    "channels": [
+      "당진팜 온라인"
+    ],
+    "tags": [],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [],
+    "note": "매실 액 첨가",
+    "sourceGrades": [
+      "A",
+      "C"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "geumsan-geumsan",
+    "name": "금산양조장",
+    "regionId": "chungnam-geumsan",
+    "eupmyeon": "금산읍",
+    "address": "충남 금산군 금산읍 밭가운데길 48",
+    "addressNote": null,
+    "lat": 36.0995346,
+    "lng": 127.4863174,
+    "geoPrecision": "road",
+    "foundedYear": 1973,
+    "productSummary": "금산 인삼막걸리(5년근, 항아리 96시간), 생 쌀막걸리",
+    "products": [
+      "geumsan-geumsan-main"
+    ],
+    "phone": null,
+    "channels": [
+      "양조장 투어"
+    ],
+    "tags": [],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [],
+    "note": "1973년 세 양조장 통합",
+    "sourceGrades": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "buyeo-gaekje",
+    "name": "객제(양조장)",
+    "regionId": "chungnam-buyeo",
+    "eupmyeon": "부여읍",
+    "address": "충남 부여군 부여읍 사비로100번길 10, 3호(부여청년센터)",
+    "addressNote": null,
+    "lat": 36.2813454,
+    "lng": 126.9115003,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "감탄주 13%(과하주, 제주 한라봉)",
+    "products": [
+      "buyeo-gaekje-main"
+    ],
+    "phone": null,
+    "channels": [
+      "kegzei.com"
+    ],
+    "tags": [
+      "TOP10-2025",
+      "대한민국주류대상-2025"
+    ],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [
+      "감탄주는 과하주(약주 계열)라 막걸리로 분류하지 않습니다."
+    ],
+    "note": null,
+    "sourceGrades": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "buyeo-baekjewon",
+    "name": "백제원주조",
+    "regionId": "chungnam-buyeo",
+    "eupmyeon": "초촌면",
+    "address": "충남 부여군 초촌면 선사로29번길 30",
+    "addressNote": null,
+    "lat": 36.2653205,
+    "lng": 127.016902,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "앉은뱅이 생탁주",
+    "products": [],
+    "phone": null,
+    "channels": [],
+    "tags": [],
+    "status": "phone_check",
+    "needsCall": true,
+    "caveats": [
+      "근거가 개인 후기뿐이라 전화번호·영업을 확인하고 있습니다."
+    ],
+    "note": null,
+    "sourceGrades": [
+      "D",
+      "C"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "seocheon-jongcheon",
+    "name": "종천주조장",
+    "regionId": "chungnam-seocheon",
+    "eupmyeon": "종천면",
+    "address": "충남 서천군 종천면 충서로 456-1",
+    "addressNote": null,
+    "lat": 36.1093183,
+    "lng": 126.6404886,
+    "geoPrecision": "road",
+    "foundedYear": 1972,
+    "productSummary": "종천 생막걸리 6%(750·900ml), 소곡주",
+    "products": [
+      "seocheon-jongcheon-main"
+    ],
+    "phone": null,
+    "channels": [
+      "지역 마트"
+    ],
+    "tags": [],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [],
+    "note": "저온숙성, 탄산이 강점",
+    "sourceGrades": [
+      "C",
+      "B"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "cheongyang-arirang",
+    "name": "아리랑주조(두이술공방)",
+    "regionId": "chungnam-cheongyang",
+    "eupmyeon": "대치면",
+    "address": "충남 청양군 대치면 방죽골길 46-19",
+    "addressNote": null,
+    "lat": 36.469466,
+    "lng": 126.8414604,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "술공방 9.0 생막걸리 9%, 칠갑산 알밤 생막걸리, 유성별",
+    "products": [
+      "cheongyang-arirang-main"
+    ],
+    "phone": "041-943-7678",
+    "channels": [],
+    "tags": [],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [],
+    "note": "청양 햅쌀 + 석간수, 2018 총리공관 만찬주",
+    "sourceGrades": [
+      "C",
+      "B"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "cheongyang-dunsong",
+    "name": "청양둔송구기주",
+    "regionId": "chungnam-cheongyang",
+    "eupmyeon": "운곡면",
+    "address": "충남 청양군 운곡면 추광길 2-10",
+    "addressNote": null,
+    "lat": 36.5628297,
+    "lng": 126.8594977,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "둔송구기주(구기자 약주)",
+    "products": [
+      "cheongyang-dunsong-main"
+    ],
+    "phone": null,
+    "channels": [],
+    "tags": [
+      "식품명인"
+    ],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [
+      "둔송구기주는 약주입니다."
+    ],
+    "note": "식품명인 제11호, 150년 가양주",
+    "sourceGrades": [
+      "B",
+      "C"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "cheongyang-chilgapsan",
+    "name": "칠갑산주조",
+    "regionId": "chungnam-cheongyang",
+    "eupmyeon": "목면",
+    "address": "충남 청양군 목면 무술길 2",
+    "addressNote": null,
+    "lat": 36.4286807,
+    "lng": 127.0092776,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "탁주, 구기자주",
+    "products": [],
+    "phone": null,
+    "channels": [],
+    "tags": [],
+    "status": "phone_check",
+    "needsCall": true,
+    "caveats": [
+      "제품을 확인하고 있습니다."
+    ],
+    "note": null,
+    "sourceGrades": [
+      "A"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "cheongyang-baekjein",
+    "name": "백제인주조",
+    "regionId": "chungnam-cheongyang",
+    "eupmyeon": "장평면",
+    "address": "충남 청양군 장평면 안터골길 6-1",
+    "addressNote": null,
+    "lat": 36.3392726,
+    "lng": 126.8898229,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "칠장주 막걸리(밤·구기자·맥문동)",
+    "products": [],
+    "phone": null,
+    "channels": [],
+    "tags": [],
+    "status": "phone_check",
+    "needsCall": true,
+    "caveats": [
+      "전화번호를 확인하고 있습니다."
+    ],
+    "note": null,
+    "sourceGrades": [
+      "C"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "cheongyang-yeosulgol",
+    "name": "여술골주조",
+    "regionId": "chungnam-cheongyang",
+    "eupmyeon": "비봉면",
+    "address": "충남 청양군 비봉면 양사리 1058-1",
+    "addressNote": null,
+    "lat": 36.4903525,
+    "lng": 126.760814,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "막걸리",
+    "products": [],
+    "phone": null,
+    "channels": [],
+    "tags": [],
+    "status": "phone_check",
+    "needsCall": true,
+    "caveats": [
+      "제품을 확인하고 있습니다."
+    ],
+    "note": null,
+    "sourceGrades": [
+      "A"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "hongseong-naepo",
+    "name": "내포막걸리(홍동주조)",
+    "regionId": "chungnam-hongseong",
+    "eupmyeon": "홍동면",
+    "address": "충남 홍성군 홍동면 문당길 142",
+    "addressNote": null,
+    "lat": 36.5366466,
+    "lng": 126.7036124,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "내포막걸리 6%(유기농 쌀)",
+    "products": [
+      "hongseong-naepo-main"
+    ],
+    "phone": "041-631-2715",
+    "channels": [],
+    "tags": [],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [],
+    "note": "2011 세계유기농엑스포 공식만찬주",
+    "sourceGrades": [
+      "B",
+      "C"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "hongseong-hongju",
+    "name": "홍주막걸리",
+    "regionId": "chungnam-hongseong",
+    "eupmyeon": "홍동면",
+    "address": "충남 홍성군 홍동면 금평1길 82",
+    "addressNote": null,
+    "lat": 36.5456244,
+    "lng": 126.7002722,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "홍주 생막걸리 6%",
+    "products": [
+      "hongseong-hongju-main"
+    ],
+    "phone": "041-634-0996",
+    "channels": [],
+    "tags": [],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [],
+    "note": "쌀 100%, 15일 숙성",
+    "sourceGrades": [
+      "B"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "hongseong-taeryeong",
+    "name": "태령주조장",
+    "regionId": "chungnam-hongseong",
+    "eupmyeon": "광천읍",
+    "address": "충남 홍성군 광천읍 광천로238번길 12",
+    "addressNote": null,
+    "lat": 36.4963123,
+    "lng": 126.6235399,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "산양산삼 막걸리(주문생산)",
+    "products": [
+      "hongseong-taeryeong-main"
+    ],
+    "phone": "041-641-7897",
+    "channels": [
+      "주문생산"
+    ],
+    "tags": [],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [],
+    "note": null,
+    "sourceGrades": [
+      "B"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "hongseong-hongdong",
+    "name": "홍동양조장",
+    "regionId": "chungnam-hongseong",
+    "eupmyeon": "홍동면",
+    "address": "충남 홍성군 홍동면 광금남로 685-1",
+    "addressNote": null,
+    "lat": 36.5597274,
+    "lng": 126.6873587,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "홍동생막걸리",
+    "products": [],
+    "phone": null,
+    "channels": [],
+    "tags": [],
+    "status": "phone_check",
+    "needsCall": true,
+    "caveats": [
+      "소규모. 현황을 확인하고 있습니다."
+    ],
+    "note": null,
+    "sourceGrades": [
+      "C"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "hongseong-hongbuk",
+    "name": "홍북양조장",
+    "regionId": "chungnam-hongseong",
+    "eupmyeon": "홍북읍",
+    "address": "충남 홍성군 홍북읍 홍북로 405",
+    "addressNote": null,
+    "lat": 36.646163,
+    "lng": 126.6907598,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "누룩생쌀막걸리",
+    "products": [],
+    "phone": null,
+    "channels": [],
+    "tags": [],
+    "status": "phone_check",
+    "needsCall": true,
+    "caveats": [
+      "소규모. 현황을 확인하고 있습니다."
+    ],
+    "note": null,
+    "sourceGrades": [
+      "C"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "hongseong-gwangcheon",
+    "name": "광천탁주",
+    "regionId": "chungnam-hongseong",
+    "eupmyeon": "광천읍",
+    "address": "충남 홍성군 광천읍 홍남로 637",
+    "addressNote": null,
+    "lat": 36.5040314,
+    "lng": 126.6217958,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "광천막걸리",
+    "products": [],
+    "phone": null,
+    "channels": [],
+    "tags": [],
+    "status": "phone_check",
+    "needsCall": true,
+    "caveats": [
+      "소규모. 현황을 확인하고 있습니다."
+    ],
+    "note": null,
+    "sourceGrades": [
+      "C"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "hongseong-yongbong",
+    "name": "용봉주조",
+    "regionId": "chungnam-hongseong",
+    "eupmyeon": "홍북읍",
+    "address": "충남 홍성군 홍북읍 용봉산1길 24",
+    "addressNote": null,
+    "lat": 36.6448774,
+    "lng": 126.6614969,
+    "geoPrecision": "road",
+    "foundedYear": null,
+    "productSummary": "용봉산막걸리, 용봉백주 12%, 오향주",
+    "products": [],
+    "phone": null,
+    "channels": [],
+    "tags": [],
+    "status": "phone_check",
+    "needsCall": true,
+    "caveats": [
+      "현황을 확인하고 있습니다."
+    ],
+    "note": null,
+    "sourceGrades": [
+      "C"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "yesan-juro",
+    "name": "주로(골목양조장)",
+    "regionId": "chungnam-yesan",
+    "eupmyeon": null,
+    "address": "충남 예산군 예산상설시장 내",
+    "addressNote": null,
+    "lat": 36.68705,
+    "lng": 126.8285353,
+    "geoPrecision": "approx",
+    "foundedYear": null,
+    "productSummary": "골목막걸리 오리지널 6%·골목 12%, 예산사과막걸리, 쌀쌀이랑 9%",
+    "products": [
+      "yesan-juro-main"
+    ],
+    "phone": null,
+    "channels": [],
+    "tags": [
+      "TOP10-2026"
+    ],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [
+      "좌표는 시장 단위 근사값입니다.",
+      "예산사과막걸리는 예산시장 ‘백술상회’ 한정입니다."
+    ],
+    "note": "100% 예산쌀",
+    "sourceGrades": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "yesan-sagwawine",
+    "name": "예산사과와인",
+    "regionId": "chungnam-yesan",
+    "eupmyeon": "고덕면",
+    "address": "충남 예산군 고덕면",
+    "addressNote": null,
+    "lat": null,
+    "lng": null,
+    "geoPrecision": null,
+    "foundedYear": null,
+    "productSummary": "추사애플와인, 추사 50(증류)",
+    "products": [
+      "yesan-sagwawine-main"
+    ],
+    "phone": null,
+    "channels": [],
+    "tags": [
+      "찾아가는양조장-2014",
+      "과실주"
+    ],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [
+      "과실주 전문이라 막걸리 목록이 아니라 ‘이 지역의 다른 술’로 소개합니다."
+    ],
+    "note": null,
+    "sourceGrades": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "taean-sowon",
+    "name": "소원양조",
+    "regionId": "chungnam-taean",
+    "eupmyeon": "소원면",
+    "address": "충남 태안군 소원면 소근로 25-4",
+    "addressNote": null,
+    "lat": 36.7618831,
+    "lng": 126.1953516,
+    "geoPrecision": "road",
+    "foundedYear": 1940,
+    "productSummary": "소원 생막걸리 6%(750ml)",
+    "products": [
+      "taean-sowon-main"
+    ],
+    "phone": null,
+    "channels": [],
+    "tags": [],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [],
+    "note": "3대째, 충남도지사 품질인증",
+    "sourceGrades": [
+      "B",
+      "C"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  },
+  {
+    "id": "taean-taeanbalhyo",
+    "name": "태안발효",
+    "regionId": "chungnam-taean",
+    "eupmyeon": "남면",
+    "address": "충남 태안군 남면 안면대로 1346-13",
+    "addressNote": null,
+    "lat": 36.6366921,
+    "lng": 126.3088222,
+    "geoPrecision": "road",
+    "foundedYear": 2021,
+    "productSummary": "태안백주 12%(막걸리), 태안법주 16%(약주), 태안별주 15·25·40",
+    "products": [
+      "taean-taeanbalhyo-main"
+    ],
+    "phone": null,
+    "channels": [
+      "taferment.com"
+    ],
+    "tags": [
+      "TOP10-2025"
+    ],
+    "status": "listed",
+    "needsCall": false,
+    "caveats": [],
+    "note": "미생물 박사가 세운 양조장",
+    "sourceGrades": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "label": "충남 막걸리 1차 조사자료 (원본 표 2-1)",
+        "date": "2026-12-17"
+      }
+    ],
+    "lastVerified": "2026-12-17",
+    "story": null
+  }
+]
