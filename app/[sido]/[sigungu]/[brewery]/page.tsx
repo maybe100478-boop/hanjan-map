@@ -60,12 +60,12 @@ export default async function BreweryPage({ params }: { params: Promise<{ sido: 
 
       {b.status === "listed" && (
         <section className="mt-6">
-          <h2 className="text-sm font-semibold text-soft">맛 6축</h2>
+          <h2 className="text-sm font-semibold text-soft">맛 오각형</h2>
           <div className="mt-2 flex flex-col gap-4">
             {(items.length ? items : [null]).map((p, i) => p ? (
               <div key={p.id}>
                 {items.length > 1 && <p className="mb-1 flex items-center gap-2 font-semibold">{p.name}{p.tasteStatus === "sample" && <Badge tone="sample">샘플</Badge>}</p>}
-                <TasteRadar taste={p.taste} />
+                <TasteRadar taste={p.taste} name={p.name} rating={p.rating ?? null} />
                 {canDraw(p.taste) && <p className="mt-1 text-center text-sm text-soft">{styleLabel(p.taste)} 스타일</p>}
               </div>
             ) : <TasteRadar key={i} taste={{ sweet: null, carbonation: null, acidity: null, body: null, aroma: null, finish: null }} />)}

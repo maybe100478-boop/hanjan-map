@@ -65,6 +65,8 @@ export interface Product {
   price?: Price | null;
   taste: TasteProfile;
   tasteStatus: "not_measured" | "measured" | "sample";
+  /** 종합 평점 (10점 만점). 맛 점수의 평균이 아니라 따로 매긴다. 없으면 「준비 중」 */
+  rating?: number | null;
   aromaNote?: string | null;
   similar: { refId: string; styleNote: string; score: number | null }[];
   awards?: string[];

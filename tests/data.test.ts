@@ -3,7 +3,7 @@ import excluded from "@/data/excluded.json";
 import maps from "@/data/maps.json";
 import { breweries, breweryPath, getBreweriesByRegion, getBreweryBySlug, getSigungu, products, regions } from "@/lib/data";
 import { byDistance, haversineKm } from "@/lib/geo";
-import { canDraw, similarity, styleLabel } from "@/lib/taste";
+import { AXES, canDraw, similarity, styleLabel } from "@/lib/taste";
 
 describe("데이터 (부록 A·B 그대로)", () => {
   it("시·도 17, 충남 시·군 15, 양조장 48. 충남만 열림", () => {
@@ -51,15 +51,18 @@ describe("거리 (직선)", () => {
   });
 });
 
-describe("맛 6축", () => {
-  const full = { sweet: 2, carbonation: 4, acidity: 2, body: 2, aroma: 3, finish: 5 };
-  it("하나라도 비면 그리지 않는다", () => {
+describe("맛 오각형 (5가지, 10점)", () => {
+  const full = { sweet: 3, carbonation: 8, acidity: 4, body: 3, aroma: 5, finish: null };
+  it("다섯 맛 중 하나라도 비면 그리지 않는다 (목넘김은 이제 안 씀)", () => {
+    expect(AXES).toHaveLength(5);
     expect(canDraw(full)).toBe(true);
     expect(canDraw({ ...full, aroma: null })).toBe(false);
     expect(similarity(full, { ...full, aroma: null })).toBeNull();
   });
   it("스타일 말과 유사도", () => {
-    expect(styleLabel(full)).toBe("청량·드라이 · 가볍고 깔끔한");
+    expect(styleLabel(full)).toBe("청량·드라이");
+    expect(styleLabel({ ...full, carbonation: 3 })).toBe("가볍고 깔끔한");
     expect(similarity(full, full)).toBe(1);
+    expect(similarity(full, { ...full, sweet: 10 })!).toBeGreaterThan(0);
   });
 });

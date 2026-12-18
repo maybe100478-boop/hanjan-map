@@ -22,7 +22,7 @@ export function BreweryCard({ b, distance }: { b: Brewery; distance?: string }) 
       </div>
       {(b.foundedYear || b.note) && <p className="mt-1 text-sm text-soft">{[b.foundedYear && `${b.foundedYear}년`, b.note].filter(Boolean).join(" · ")}</p>}
       <p className="mt-1 text-[15px]">{main ? main.name : b.productSummary}</p>
-      {b.status === "listed" && <p className="mt-1 text-sm text-soft">🍶 {hasTaste ? "맛 프로필 있음" : "6축 맛 프로필 준비 중"}</p>}
+      {b.status === "listed" && <p className="mt-1 text-sm text-soft">🍶 {hasTaste ? "맛 프로필 있음" : "맛 오각형 준비 중"}</p>}
       {(b.channels.length > 0 || b.phone || distance) && (
         <p className="mt-1 text-sm text-soft">{[distance && `📍 ${distance}`, ...b.channels.slice(0, 2), b.phone].filter(Boolean).join(" · ")}</p>
       )}
