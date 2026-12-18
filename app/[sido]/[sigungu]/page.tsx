@@ -2,7 +2,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { BreweryCard } from "@/components/BreweryCard";
+import { BreweryTile } from "@/components/BreweryTile";
 import { getBreweriesByRegion, getRegion, getSigungu, getSigunguBySlug, isOtherDrink, LAST_VERIFIED, sidos } from "@/lib/data";
 
 export const dynamicParams = false;
@@ -35,14 +35,14 @@ export default async function SigunguPage({ params }: { params: Promise<{ sido: 
       {makgeolli.length ? (
         <>
           <p className="text-soft">동네 술 {makgeolli.length}곳 · 최종 확인 {LAST_VERIFIED}</p>
-          <div className="mt-4 flex flex-col gap-3">{makgeolli.map(b => <BreweryCard key={b.id} b={b} />)}</div>
+          <div className="mt-4 grid grid-cols-3 gap-2">{makgeolli.map(b => <BreweryTile key={b.id} b={b} />)}</div>
           {others.length > 0 && (
             <>
               <h2 className="mt-6 text-sm font-semibold text-soft">이 지역의 다른 술</h2>
-              <div className="mt-2 flex flex-col gap-3">{others.map(b => <BreweryCard key={b.id} b={b} />)}</div>
+              <div className="mt-2 grid grid-cols-3 gap-2">{others.map(b => <BreweryTile key={b.id} b={b} />)}</div>
             </>
           )}
-          <p className="mt-4 text-xs text-soft">ⓘ 확인이 필요한 정보는 ‘확인 중’으로 표시됩니다.</p>
+          <p className="mt-4 text-xs text-soft">ⓘ 가격은 쇼핑몰에서 찾은 대략의 값이에요. 파는 곳마다 달라요. 확인이 필요한 정보는 ‘확인 중’으로 표시됩니다.</p>
         </>
       ) : (
         // 계룡시: 「없다」가 아니라 「확인되지 않았다」

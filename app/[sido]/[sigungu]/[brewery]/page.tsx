@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Badge } from "@/components/BreweryCard";
+import { ProductCard } from "@/components/ProductCard";
 import { TasteRadar } from "@/components/TasteRadar";
 import { badgeLabel, breweries, getBreweryBySlug, getSigunguBySlug, productsOf, regionById, tasteRefs } from "@/lib/data";
 import { canDraw, similarRefs, styleLabel } from "@/lib/taste";
@@ -28,13 +29,11 @@ export async function generateMetadata({ params }: { params: Promise<{ sido: str
   return { title: `${b.name}${b.foundedYear ? ` — ${b.foundedYear}년부터` : ""} (${region.shortName})`, description: `${region.name} ${b.name}: ${b.productSummary}. 방문·구매 방법과 최종 확인일.` };
 }
 
-const KIND: Record<string, string> = { takju: "탁주(막걸리)", yakju: "약주", distilled: "증류주", fruit: "과실주", other: "기타" };
 
 export default async function BreweryPage({ params }: { params: Promise<{ sido: string; sigungu: string; brewery: string }> }) {
   const { region, b } = await load(params);
   if (!b || !region) notFound();
   const items = productsOf(b);
-  const main = items[0];
   const naver = `https://map.naver.com/p/search/${encodeURIComponent(b.address)}`;
   return (
     <article className="pt-2">
@@ -52,10 +51,11 @@ export default async function BreweryPage({ params }: { params: Promise<{ sido: 
       )}
       {b.status === "phone_check" && <p className="mt-3 text-sm text-soft">아직 확인 중인 곳입니다. 찾아가기 전에 전화로 확인하세요.</p>}
 
-      <section className="mt-6">
-        <h2 className="text-sm font-semibold text-soft">대표 술</h2>
-        <p className="mt-1 text-lg font-semibold">{b.productSummary}</p>
-        {main && main.kind !== "takju" && <p className="text-sm text-soft">{KIND[main.kind]}</p>}
+      <section className="mt-5">
+        <h2 className="text-sm font-semibold text-soft">이 집 술</h2>
+        <div className="mt-2 flex flex-col gap-3">
+          {items.length ? items.map(p => <ProductCard key={p.id} p={p} />) : <p className="text-lg font-semibold">{b.productSummary}</p>}
+        </div>
       </section>
 
       {b.status === "listed" && (
@@ -73,7 +73,7 @@ export default async function BreweryPage({ params }: { params: Promise<{ sido: 
         </section>
       )}
 
-      {b.status === "listed" && (
+      {b.status === "listed" && items.some(p => canDraw(p.taste)) && (
         <section className="mt-6">
           <h2 className="text-sm font-semibold text-soft">비슷한 맛의 대중 막걸리</h2>
           {(() => {
@@ -94,10 +94,12 @@ export default async function BreweryPage({ params }: { params: Promise<{ sido: 
         </div>
       </section>
 
-      <section className="mt-6">
-        <h2 className="text-sm font-semibold text-soft">연혁·이야기</h2>
-        <p className="mt-1 text-sm text-soft">{b.story ?? "이야기를 쓰고 있어요."}</p>
-      </section>
+      {b.story && (
+        <section className="mt-6">
+          <h2 className="text-sm font-semibold text-soft">연혁·이야기</h2>
+          <p className="mt-1 text-sm text-soft">{b.story}</p>
+        </section>
+      )}
 
       <details className="mt-6 text-sm text-soft">
         <summary className="cursor-pointer font-semibold">출처 보기</summary>

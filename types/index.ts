@@ -67,6 +67,18 @@ export interface Product {
   tasteStatus: "not_measured" | "measured" | "sample";
   /** 종합 평점 (10점 만점). 맛 점수의 평균이 아니라 따로 매긴다. 없으면 「준비 중」 */
   rating?: number | null;
+  /** 생막걸리(살균 안 함, 유통기한 짧음)면 true, 살균이면 false, 모르면 null */
+  fresh?: boolean | null;
+  /** 예: "냉장 10일" */
+  shelfLife?: string | null;
+  /** 나오는 크기들. 예: ["750ml", "1.7L"] */
+  sizes?: string[] | null;
+  /** 예: "1,800~3,000원 (750ml)" */
+  priceRange?: string | null;
+  priceSource?: { label: string; url?: string; checked: string } | null;
+  /** public/ 아래 경로. 예: "/products/gongju-sagok.jpg" — 직접 찍었거나 허락받은 사진만 */
+  photo?: string | null;
+  photoCredit?: string | null;
   aromaNote?: string | null;
   similar: { refId: string; styleNote: string; score: number | null }[];
   awards?: string[];
